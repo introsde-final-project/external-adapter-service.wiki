@@ -73,17 +73,6 @@ Logs the `JSON` output acquired from the external food recommendation service by
 
 Logs the `JSON` output acquired from the external daily quote service by our application by hitting API request.
 
-### Supported API Requests
-
-`Request #1: GET /quote`
-
-Gives daily quote in `JSON` format.
-
-`Request #2: GET /foodrecomm`
-
-Gives food recommendation in `JSON` format.
-
-
 ### Program Execution
 
 #### To Execute Server:
