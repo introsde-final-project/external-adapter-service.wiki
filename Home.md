@@ -1,14 +1,14 @@
 # External Adapter Service
 
-#### Structure
+### Structure
 
 In the root file there are following files and folders.
 
-**Source Folder (src)**
+#### Source Folder (src)
 
 Possess source code files utilized in this application.
 
-*ExternalService*
+#### ExternalService
 
 This folder consists two major files:
 
@@ -20,28 +20,28 @@ Sends request to the external service which is [Edamam - Eat Better!](https://ww
 
 Sends request to the external service which is [Quotes On Design](http://quotesondesign.com/) and obtains various daily quotes on `JSON` format.
 
-*Resources*
+#### Resources
 
 Consists of the java classes which are responsible to implement the API requests sent by the client applications. It mainly consists of `FoodRecommResource.java` and `QuoteResource.java`.
 
 
-*Documentation*
+#### Documentation
 
 Consists API Documentation files.
 
-*App.java*
+#### App.java
 
 Responsible to establish server.
 
-*ApplicationConfig.java*
+#### ApplicationConfig.java
 
 Configures the application.
 
-*ExceptionListener.java*
+#### ExceptionListener.java
 
 Used for Exception Handling.
 
-*WebContent*
+#### WebContent
 
 Consists the files that are required for setup.
 
@@ -49,31 +49,31 @@ Consists the files that are required for setup.
 
 Required to set up server.
 
-*Procfile*
+#### Procfile
 
 Required to run command in Heroku.
 
-*App.json*
+#### App.json
 
 Consists Heroku setups.
 
-*build.xml*
+#### build.xml
 
 It is a low-level mechanism to package. It compiles and archives source code into a single `jar` file.
 
-*ivy.xml*
+#### ivy.xml
 
 Contains description of the dependencies of a module, its published artifacts and its configurations.
 
-*food-recomm.log*
+#### food-recomm.log
 
 Logs the `JSON` output acquired from the external food recommendation service by our application by hitting API request.
 
-*quotation.log*
+#### quotation.log
 
 Logs the `JSON` output acquired from the external daily quote service by our application by hitting API request.
 
-#### Supported API Requests
+### Supported API Requests
 
 `Request #1: GET /quote`
 
@@ -84,9 +84,9 @@ Gives daily quote.
 Gives food recommendation.
 
 
-#### Program Execution
+### Program Execution
 
-To Execute Server:
+#### To Execute Server:
 
 1. Open the terminal.
 
@@ -94,7 +94,7 @@ To Execute Server:
 
 3. Run `ant start`.
 
-To View API Documentation:
+#### To View API Documentation:
 
 1. Go to the folder named `Documentation`.
 
