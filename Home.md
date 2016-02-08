@@ -1,5 +1,5 @@
 # External Adapter Service
-
+This service is based on RESTful APIs to design and implement a Client and Server architecture. 
 ### Structure
 
 In the root file there are following files and folders.
@@ -77,11 +77,11 @@ Logs the `JSON` output acquired from the external daily quote service by our app
 
 `Request #1: GET /quote`
 
-Gives daily quote.
+Gives daily quote in `JSON` format.
 
 `Request #2: GET /foodrecomm`
 
-Gives food recommendation.
+Gives food recommendation in `JSON` format.
 
 
 ### Program Execution
