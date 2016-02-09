@@ -1,5 +1,5 @@
 # External Adapter Service
-This service is based on RESTful APIs to design and implement a Client and Server architecture. 
+This service is based on [RESTful APIs](https://github.com/introsde-final-project/external-adapter-service/wiki/Supported-APIs) to design and implement a Client and Server architecture. 
 ### Structure
 
 In the root file there are following files and folders.
